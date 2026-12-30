@@ -17,4 +17,4 @@ Both are open. Fork them for your own musings.
 
 ### Find me also:
 
-[AI Enablement Academy](https://aienablement.academy) · [LinkedIn](https://linkedin.com/in/klarahermesz) · [🎙️ Learning Meets AI](https://open.spotify.com/show/5k1a6xVJV2lgyJ0TIYffMS) · hello@klarahermesz.com
+[AI Enablement Academy](https://aienablement.academy) · [LinkedIn](https://linkedin.com/in/klarahermesz)
